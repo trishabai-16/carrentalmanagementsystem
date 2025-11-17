@@ -1,0 +1,20 @@
+name: Build and Test Frontend
+
+on:
+  push:
+    branches: [ "main" ]
+  pull_request:
+    branches: [ "main" ]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v3
+
+      - name: Install Dependencies
+        run: echo "No dependencies for simple HTML/CSS/JS"
+
+      - name: Run Tests
+        run: echo "No tests yet, frontend build successful!"
