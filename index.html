@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Car Rental Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Car Rental Management System</h1>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Cars</a>
+            <a href="#">Bookings</a>
+            <a href="#">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h2>Rent Your Car Today</h2>
+        <p>Reliable, Affordable & Easy Booking</p>
+        <button>Book Now</button>
+    </section>
+
+    <section class="cars">
+        <h2>Available Cars</h2>
+
+        <div class="car-card">
+            <img src="assets/car.jpg" alt="Car Image">
+            <h3>Hyundai i20</h3>
+            <p>Price: ₹1500/day</p>
+            <button onclick="bookNow('Hyundai i20')">Book</button>
+        </div>
+
+        <div class="car-card">
+            <img src="assets/car.jpg" alt="Car Image">
+            <h3>Maruti Swift</h3>
+            <p>Price: ₹1200/day</p>
+            <button onclick="bookNow('Maruti Swift')">Book</button>
+        </div>
+
+    </section>
+
+    <footer>
+        <p>© 2025 Car Rental Management System. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
